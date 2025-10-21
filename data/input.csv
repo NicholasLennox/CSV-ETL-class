@@ -1,0 +1,6 @@
+name,age,city
+Alice   ,25,LONDON
+Bob,,Paris
+Charlie  ,30,null
+Diana ,28,oslo  
+Nicholas, 32, New YORK 

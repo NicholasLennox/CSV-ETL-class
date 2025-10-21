@@ -1,0 +1,6 @@
+Name,Age,City,IsAdult,ValidAge
+Alice,25,London,,true
+Bob,-1,Paris,,false
+Charlie,30,Unknown,,true
+Diana,28,Oslo,,true
+Nicholas,32,New York,,true
